@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="offline.css">
+    </head>
+    <body style="background-color: #333333; display: flex;"
+    onload="
+            function checkConnection()
+            {
+                Android.checkConnection();
+                setTimeout(checkConnection, 500);
+            }
+            checkConnection();
+    ">
+        <label>Looking for internet connection</label>
+        <span id="loader"></span>
+    </body>
+</html>
+
